@@ -1,0 +1,17 @@
+{
+	id: "53fe876a-e22e-463f-84e9-a0b28b90a9ac"
+	type: "player"
+	player_name: "huasheng20241"
+	ranks: {
+		53fe876a-e22e-463f-84e9-a0b28b90a9ac: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "huasheng20241"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF59E0"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

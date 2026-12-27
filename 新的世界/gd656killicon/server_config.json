@@ -1,0 +1,13 @@
+{
+  "combo_window": 5.0,
+  "assist_timeout": 180,
+  "max_limit": 2147483647,
+  "scoreboard_display_name": "Player Score",
+  "killboard_display_name": "Player Kills",
+  "deathboard_display_name": "Player Deaths",
+  "assistboard_display_name": "Player Assists",
+  "disabled_bonuses": [
+    49
+  ],
+  "bonus_expressions": {}
+}
